@@ -1,0 +1,20 @@
+{
+  "name": "steps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "step1-basics.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon step7-delete.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
